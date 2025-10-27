@@ -128,7 +128,7 @@ Cette option est recommandée si vous utilisez AWS Academy Learner Lab (généra
 
 ### 3. Récupération des identifiants
 
-1. Dans la console AWS, cliquez sur **AWS Details**
+1. Cliquez sur **AWS Details**
 2. Cliquez sur **AWS CLI**
 3. Les identifiants s'affichent dans une fenêtre
 
